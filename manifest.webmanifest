@@ -1,0 +1,21 @@
+{
+  "name": "Aaqib Khalique — Full Stack .NET & AI Engineer",
+  "short_name": "Aaqib Khalique",
+  "description": "Personal 3D portfolio of Aaqib Khalique, Full Stack .NET & AI Engineer specializing in ASP.NET Core, Blazor, .NET MAUI, SQL Server, and LLM/AI integrations.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060e18",
+  "theme_color": "#14b8a6",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

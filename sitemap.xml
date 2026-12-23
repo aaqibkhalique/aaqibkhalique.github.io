@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://aaqibkhalique.github.io/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://aaqibkhalique.github.io/assets/aaqib-khalique.jpg</image:loc>
+      <image:title>Aaqib Khalique — Full Stack .NET and AI Engineer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aaqibkhalique.github.io/assets/og-cover.jpg</image:loc>
+      <image:title>Aaqib Khalique Portfolio Preview Card</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aaqibkhalique.github.io/assets/project-umrah.jpg</image:loc>
+      <image:title>Umrah Travel Companion App and Admin Portal</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aaqibkhalique.github.io/assets/project-booking.jpg</image:loc>
+      <image:title>BookingMonster Booking and Management Platform</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://aaqibkhalique.github.io/assets/Aaqib_Khalique_CV.pdf</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

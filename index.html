@@ -1,93 +1,1118 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aaqib Khalique - Portfolio</title>
-<style>
-    /* styles.css */
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-}
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#060e18" />
 
-header {
-    background-color: #333;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
+  <!-- Primary SEO -->
+  <title>Aaqib Khalique — Full Stack .NET &amp; AI Engineer | ASP.NET Core, Blazor, .NET MAUI</title>
+  <meta name="description" content="Aaqib Khalique is a Full Stack .NET &amp; AI Engineer with 5+ years of experience building enterprise ASP.NET Core APIs, Blazor &amp; Angular web apps, .NET MAUI cross-platform mobile apps, and practical LLM/AI integrations. Based in Karachi, Pakistan — available worldwide on WhatsApp, Upwork &amp; Fiverr." />
+  <meta name="keywords" content="Aaqib Khalique, Aaqib Khaliq, Full Stack .NET Developer, AI Engineer, ASP.NET Core Developer, Blazor Developer, .NET MAUI Developer, C# Engineer Pakistan, Karachi Software Engineer, LLM API Integration, SignalR Developer, MudBlazor, Angular, SQL Server, Freelance .NET Developer" />
+  <meta name="author" content="Aaqib Khalique" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://aaqibkhalique.github.io/" />
 
-nav ul {
-    list-style-type: none;
-    display: flex;
-    justify-content: center;
-    background-color: #333;
-    padding: 10px;
-}
+  <!-- Geo / Local SEO -->
+  <meta name="geo.region" content="PK-SD" />
+  <meta name="geo.placename" content="Karachi" />
 
-nav li {
-    margin: 0 20px;
-}
+  <!-- Open Graph (LinkedIn, WhatsApp, Facebook) -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Aaqib Khalique — Portfolio" />
+  <meta property="og:url" content="https://aaqibkhalique.github.io/" />
+  <meta property="og:title" content="Aaqib Khalique — Full Stack .NET &amp; AI Engineer" />
+  <meta property="og:description" content="5+ years building enterprise web apps, .NET MAUI mobile apps, SignalR real-time systems, and practical AI/LLM integrations. Live Google Play app with 380+ downloads." />
+  <meta property="og:image" content="https://aaqibkhalique.github.io/assets/og-cover.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Aaqib Khalique — Full Stack .NET and AI Engineer portfolio card" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="profile:first_name" content="Aaqib" />
+  <meta property="profile:last_name" content="Khalique" />
+  <meta property="profile:username" content="aaqibkhalique" />
 
-nav a {
-    text-decoration: none;
-    color: white;
-}
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aaqib Khalique — Full Stack .NET &amp; AI Engineer" />
+  <meta name="twitter:description" content="ASP.NET Core, Blazor, .NET MAUI, Angular, SQL Server &amp; LLM/AI API integration specialist. Available for remote freelance &amp; full-time roles." />
+  <meta name="twitter:image" content="https://aaqibkhalique.github.io/assets/og-cover.jpg" />
 
-section {
-    margin: 20px;
-}
+  <!-- Icons & Manifest -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
 
-footer {
-    text-align: center;
-    background-color: #333;
-    color: white;
-    padding: 10px;
-}
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
-</style>
+  <!-- Preload Hero Portrait -->
+  <link rel="preload" as="image" href="assets/aaqib-khalique.jpg" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Three.js Import Map (Zero build step, CDN cached) -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+
+  <!-- Rich JSON-LD Structured Data for Google Search Knowledge & Rich Results -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://aaqibkhalique.github.io/#website",
+          "url": "https://aaqibkhalique.github.io/",
+          "name": "Aaqib Khalique — Full Stack .NET & AI Engineer",
+          "description": "Official portfolio and personal profile of Aaqib Khalique, Full Stack .NET & AI Engineer specializing in ASP.NET Core, Blazor, .NET MAUI, Angular, SQL Server, and LLM/AI API integration.",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://aaqibkhalique.github.io/#person" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://aaqibkhalique.github.io/#profilepage",
+          "url": "https://aaqibkhalique.github.io/",
+          "name": "Aaqib Khalique — Portfolio & Developer Profile",
+          "isPartOf": { "@id": "https://aaqibkhalique.github.io/#website" },
+          "mainEntity": { "@id": "https://aaqibkhalique.github.io/#person" },
+          "dateModified": "2026-12-22"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://aaqibkhalique.github.io/#person",
+          "name": "Aaqib Khalique",
+          "alternateName": ["Aaqib Khaliq", "aaqibkhalique", "aaqibkhaliq"],
+          "givenName": "Aaqib",
+          "familyName": "Khalique",
+          "jobTitle": "Full Stack .NET & AI Engineer",
+          "description": "Full Stack AI Engineer with 5+ years of experience designing and shipping enterprise web apps, cross-platform mobile apps, real-time SignalR systems, and LLM/AI integrations.",
+          "url": "https://aaqibkhalique.github.io/",
+          "image": "https://aaqibkhalique.github.io/assets/aaqib-khalique.jpg",
+          "email": "mailto:aaqib.khalique@outlook.com",
+          "telephone": "+92-322-8253110",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Karachi",
+            "addressRegion": "Sindh",
+            "addressCountry": "PK"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Noor Ul Harmain Travel & Tours"
+          },
+          "alumniOf": [
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "Lincoln University College Malaysia"
+            },
+            {
+              "@type": "EducationalOrganization",
+              "name": "Aptech Learning Center"
+            }
+          ],
+          "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Google Play Academy: Store Listing Certificate",
+            "credentialCategory": "certification",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Google Play Academy"
+            }
+          },
+          "knowsAbout": [
+            "C#", "ASP.NET Core", "ASP.NET MVC", "RESTful Web APIs", "SignalR",
+            "Entity Framework", "SQL Server", "System Design", "Clean Architecture",
+            "Onion Architecture", "Elsa Workflow", "LLM Integration", "AI APIs",
+            "AI Chat Assistants", "Prompt Engineering", "Blazor", "MudBlazor",
+            "Angular", "React", "JavaScript", "TypeScript", ".NET MAUI",
+            "MAUI Blazor Hybrid", "Firebase Cloud Messaging", "Google Play Publishing",
+            "Node.js", "Python", "ZKTeco Biometric Integration", "SFTP",
+            "M-Files", "E-Signature Workflows", "GitHub Actions", "Azure DevOps", "CI/CD"
+          ],
+          "sameAs": [
+            "https://linkedin.com/in/aaqib-khalique",
+            "https://github.com/aaqibkhalique",
+            "https://fiverr.com/aaqibkhalique",
+            "https://upwork.com/aaqibkhalique",
+            "https://play.google.com/store/apps/details?id=com.companyname.noorulharmain"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "sales and hiring",
+            "telephone": "+92-322-8253110",
+            "email": "aaqib.khalique@outlook.com",
+            "availableLanguage": ["English", "Urdu"]
+          }
+        },
+        {
+          "@type": "ItemList",
+          "name": "Featured Software Projects by Aaqib Khalique",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "MobileApplication",
+                "name": "Umrah Travel Companion App & Admin Portal",
+                "operatingSystem": "Android",
+                "applicationCategory": "TravelApplication",
+                "url": "https://play.google.com/store/apps/details?id=com.companyname.noorulharmain",
+                "author": { "@id": "https://aaqibkhalique.github.io/#person" },
+                "description": "Two-sided travel platform with a customer mobile app (380+ Google Play downloads), SignalR real-time chat, Firebase FCM push notifications, and a branch admin web portal."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "BookingMonster: Booking and Management Platform",
+                "applicationCategory": "BusinessApplication",
+                "author": { "@id": "https://aaqibkhalique.github.io/#person" },
+                "description": "All-in-one reservation, staff operations, waiver, POS checkout, and invoicing platform built with Blazor, .NET MAUI, and MudBlazor for a repeat US client."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "MobileApplication",
+                "name": "Home Service Marketplace App",
+                "applicationCategory": "LifestyleApplication",
+                "author": { "@id": "https://aaqibkhalique.github.io/#person" },
+                "description": "Cross-platform mobile app built with .NET MAUI Blazor Hybrid and MudBlazor for booking plumbing, electrical, and cleaning services."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Project and Task Management System",
+                "applicationCategory": "BusinessApplication",
+                "author": { "@id": "https://aaqibkhalique.github.io/#person" },
+                "description": "Responsive project creation, task assignment, and progress tracking dashboard built with Blazor Hybrid and MudBlazor."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Cross-Platform Desktop MVP (Windows & macOS)",
+                "operatingSystem": "Windows, macOS",
+                "applicationCategory": "UtilitiesApplication",
+                "author": { "@id": "https://aaqibkhalique.github.io/#person" },
+                "description": "Secure SFTP file upload and download desktop MVP built with .NET MAUI and C# for an Upwork client."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What technologies does Aaqib Khalique specialize in?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aaqib Khalique specializes in C#, ASP.NET Core, RESTful Web APIs, Blazor, MudBlazor, Angular, React, .NET MAUI Blazor Hybrid, SQL Server, SignalR real-time chat, Firebase Cloud Messaging (FCM), and practical LLM/AI API integration. He also works comfortably in Node.js and Python."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Aaqib Khalique available for freelance or remote full-stack projects?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Aaqib works with international clients across the US, Europe, and the Middle East via direct WhatsApp inquiries, Upwork, and Fiverr for web applications, cross-platform mobile apps, API architecture, and AI feature integration."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I contact Aaqib Khalique directly?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can message Aaqib directly on WhatsApp at +92 322 8253110, email aaqib.khalique@outlook.com, or connect on LinkedIn, GitHub, Upwork, and Fiverr."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
 </head>
 <body>
-    <header>
-        <h1>Welcome to Aaqib Khalique's Portfolio</h1>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Interactive Three.js 3D Architectural Sculpture Canvas -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <div class="page-shell">
+    <!-- Sticky Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" aria-label="Aaqib Khalique home">
+          <span class="brand-mark" aria-hidden="true">AK</span>
+          <span>Aaqib Khalique</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="assets/Aaqib_Khalique_CV.pdf" download="Aaqib_Khalique_CV.pdf" class="btn btn-ghost btn-sm" id="nav-cv-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            CV
+          </a>
+          <a href="https://wa.me/923228253110?text=Assalam%20o%20Alaikum%20Aaqib%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" id="nav-wa-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L.06 24l6.3-1.65a11.87 11.87 0 0 0 5.7 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.46-4.44 9.9-9.9 9.9Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </header>
-    <nav>
-        <!-- You can add navigation links here -->
-        <ul>
-            <li><a href="#about">About Me</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I'm Aaqib Khalique, a full-stack developer with over 2 years of experience in .NET Core, Maui Hybrid Blazor, HTML, CSS, JavaScript, and SQL Server.
-        </p>
-    </section>
-    <section id="projects">
-        <h2>Projects</h2>
-        <!-- List your projects and provide links or descriptions here -->
-        <div class="project">
-            <h3>Project 1</h3>
-            <p>Description of Project 1</p>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <div class="drawer-cta">
+        <a href="https://wa.me/923228253110?text=Assalam%20o%20Alaikum%20Aaqib%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Chat on WhatsApp</a>
+        <a href="assets/Aaqib_Khalique_CV.pdf" download="Aaqib_Khalique_CV.pdf" class="btn btn-ghost">Download CV (PDF)</a>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- HERO SECTION -->
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">Karachi, Pakistan &middot; Working Worldwide</p>
+            <h1 class="hero-name">Aaqib Khalique</h1>
+            <p class="hero-role">Full Stack .NET &amp; AI Engineer</p>
+            <p class="hero-summary">
+              I engineer complete systems end to end — from clean UI and ASP.NET Core APIs to SQL Server databases, cross-platform .NET MAUI apps, real-time SignalR messaging, and practical LLM &amp; AI integrations built for long-term reliability.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="https://wa.me/923228253110?text=Assalam%20o%20Alaikum%20Aaqib%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="hero-wa-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L.06 24l6.3-1.65a11.87 11.87 0 0 0 5.7 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.46-4.44 9.9-9.9 9.9Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+                Chat on WhatsApp
+              </a>
+              <a href="#projects" class="btn btn-primary" id="hero-projects-btn">
+                View Projects
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a href="assets/Aaqib_Khalique_CV.pdf" download="Aaqib_Khalique_CV.pdf" class="btn btn-ghost" id="hero-cv-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Download CV
+              </a>
+            </div>
+
+            <div class="hero-metrics" role="list" aria-label="Career highlights">
+              <div role="listitem">
+                <div class="metric-value">5+ Years</div>
+                <div class="metric-label">Full-stack production engineering</div>
+              </div>
+              <div role="listitem">
+                <div class="metric-value">380+</div>
+                <div class="metric-label">Google Play app downloads</div>
+              </div>
+              <div role="listitem">
+                <div class="metric-value">US · EU · Global</div>
+                <div class="metric-label">Repeat international clients</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="portrait-card" data-tilt="8">
+              <div class="portrait-frame">
+                <img
+                  src="assets/aaqib-khalique.jpg"
+                  alt="Professional portrait of Aaqib Khalique, Full Stack .NET and AI Engineer"
+                  width="677"
+                  height="686"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </div>
+              <figcaption class="portrait-caption">
+                <div>
+                  <strong>Aaqib Khalique</strong>
+                  <span>System Design · .NET · AI</span>
+                </div>
+                <span class="portrait-availability">Available</span>
+              </figcaption>
+            </figure>
+            <p class="hero-scene-hint" aria-hidden="true">
+              <span>Move cursor &amp; scroll to explore 3D architecture</span>
+            </p>
+          </div>
         </div>
-        <div class="project">
-            <h3>Project 2</h3>
-            <p>Description of Project 2</p>
+      </section>
+
+      <!-- ABOUT & ENGINEERING APPROACH -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">01 · Profile</p>
+            <h2 class="section-title">Systems thinker who owns every layer from UI to release.</h2>
+            <p class="section-subtitle">
+              Whether building enterprise HRMS platforms, two-sided travel systems, or AI-powered product workflows, I focus on clarity, edge cases, and maintainable architecture.
+            </p>
+          </div>
+
+          <div class="about-layout reveal">
+            <div class="about-prose">
+              <p>
+                I am a <strong>Full Stack .NET &amp; AI Engineer</strong> with over 5 years of hands-on experience delivering production web and cross-platform mobile applications with <strong>C#, ASP.NET Core, Web APIs, Blazor, Angular, .NET MAUI, and SQL Server</strong>.
+              </p>
+              <p>
+                Beyond the .NET ecosystem, I integrate <strong>LLM and AI APIs</strong> into real products as practical features — chat assistants, automated workflows, and intelligent tools — and work comfortably across <strong>Node.js, React, and Python</strong>, selecting technologies based on engineering fundamentals rather than checklists.
+              </p>
+              <p>
+                I take full ownership from requirements and architecture through testing, deployment, and store release — including a live <strong>Google Play app (380+ downloads)</strong> with a companion web portal, real-time SignalR chat, and Firebase Cloud Messaging push notifications. Outside client work, I volunteer as a <strong>Full Stack Instructor</strong> at Apex Education Forum, mentoring beginners on real-world projects.
+              </p>
+            </div>
+
+            <dl class="about-highlights">
+              <div class="highlight-row">
+                <dt>Base</dt>
+                <dd>Karachi, Pakistan (PKT · UTC+5)</dd>
+              </div>
+              <div class="highlight-row">
+                <dt>Primary Stack</dt>
+                <dd>C#, ASP.NET Core, Blazor, .NET MAUI, SQL Server</dd>
+              </div>
+              <div class="highlight-row">
+                <dt>AI &amp; Realtime</dt>
+                <dd>LLM APIs, AI Assistants, SignalR, Firebase FCM</dd>
+              </div>
+              <div class="highlight-row">
+                <dt>Certification</dt>
+                <dd>Google Play Academy — Store Listing</dd>
+              </div>
+              <div class="highlight-row">
+                <dt>Languages</dt>
+                <dd>English &amp; Urdu</dd>
+              </div>
+              <div class="highlight-row">
+                <dt>Direct Contact</dt>
+                <dd>+92 322 8253110 (WhatsApp / Call)</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="approach-grid reveal">
+            <article class="approach-card">
+              <span class="approach-index">APPROACH / 01</span>
+              <h3>Understand first</h3>
+              <p>Trace the complete flow — UI, API, database, and external services — before changing a single line.</p>
+            </article>
+            <article class="approach-card">
+              <span class="approach-index">APPROACH / 02</span>
+              <h3>Explain the why</h3>
+              <p>Choose approaches on clear trade-offs (SignalR for live chat, FCM for push) and defend architectural decisions.</p>
+            </article>
+            <article class="approach-card">
+              <span class="approach-index">APPROACH / 03</span>
+              <h3>Plan for failure</h3>
+              <p>Design for authentication, validation, edge cases, and graceful error recovery — never just the happy path.</p>
+            </article>
+            <article class="approach-card">
+              <span class="approach-index">APPROACH / 04</span>
+              <h3>Own the outcome</h3>
+              <p>Carry work cleanly from discovery to release while keeping codebases layered, readable, and maintainable.</p>
+            </article>
+          </div>
         </div>
-        <!-- Add more project sections as needed -->
-    </section>
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>
-            You can reach me at: aaqib.khalique@outlook.com
+      </section>
+
+      <!-- SELECTED PROJECTS -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">02 · Selected Work</p>
+            <h2 class="section-title">Production platforms shipped for real users worldwide.</h2>
+            <p class="section-subtitle">
+              From live Google Play travel companions to US SaaS booking platforms and cross-platform Windows/macOS tools. Select any project to inspect the architecture.
+            </p>
+          </div>
+
+          <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Projects (5)</button>
+            <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile &amp; MAUI</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web &amp; Blazor</button>
+            <button type="button" class="filter-btn" data-filter="desktop" aria-pressed="false">Desktop</button>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Flagship Project 1 -->
+            <article class="project-card is-featured reveal" data-category="mobile web" data-tilt="3">
+              <div class="project-media">
+                <picture>
+                  <source srcset="assets/project-umrah.webp" type="image/webp" />
+                  <img src="assets/project-umrah.jpg" alt="Umrah Travel Companion mobile app and branch admin portal showcase" width="1200" height="675" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="project-meta">
+                    <span>Two-Sided Platform</span>
+                    <span class="live-tag">Live on Google Play · 380+</span>
+                  </div>
+                  <h3 class="project-title">Umrah Travel Companion App &amp; Admin Portal</h3>
+                  <p class="project-desc">
+                    Full customer mobile app and branch staff web portal for Noor Ul Harmain Travel &amp; Tours. Features trip itineraries, hotels, ziyarat, meal vouchers, tickets, SignalR multimedia chat (text, voice, photo, video, documents), Firebase FCM push notifications, and Umrah/Hajj custom quote requests.
+                  </p>
+                  <div class="project-stack">
+                    <span class="stack-item">.NET MAUI</span>
+                    <span class="stack-item">ASP.NET Core</span>
+                    <span class="stack-item">SignalR</span>
+                    <span class="stack-item">Firebase FCM</span>
+                    <span class="stack-item">SQL Server</span>
+                  </div>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-primary btn-sm" data-project-open="umrah">Case Study</button>
+                  <a href="https://play.google.com/store/apps/details?id=com.companyname.noorulharmain" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                    View on Google Play
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card reveal" data-category="web mobile" data-tilt="4">
+              <div class="project-media">
+                <picture>
+                  <source srcset="assets/project-booking.webp" type="image/webp" />
+                  <img src="assets/project-booking.jpg" alt="BookingMonster reservation and POS management platform interface visualization" width="1200" height="675" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="project-meta">
+                    <span>SaaS Platform</span>
+                    <span class="live-tag">Repeat US Client</span>
+                  </div>
+                  <h3 class="project-title">BookingMonster: Booking &amp; Management Platform</h3>
+                  <p class="project-desc">
+                    Unified reservations, staff operations, waivers, POS checkout, invoices, and customer management inside a reusable component architecture built for SaaS scale, payments, and real-time workflows.
+                  </p>
+                  <div class="project-stack">
+                    <span class="stack-item">Blazor</span>
+                    <span class="stack-item">.NET MAUI</span>
+                    <span class="stack-item">MudBlazor</span>
+                    <span class="stack-item">C#</span>
+                  </div>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-ghost btn-sm" data-project-open="bookingmonster">View Details</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card reveal" data-category="mobile" data-tilt="4">
+              <div class="project-media">
+                <picture>
+                  <source srcset="assets/project-marketplace.webp" type="image/webp" />
+                  <img src="assets/project-marketplace.jpg" alt="Home Service Marketplace cross-platform mobile booking app showcase" width="1200" height="675" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="project-meta">
+                    <span>Mobile Marketplace</span>
+                    <span>Cross-Platform</span>
+                  </div>
+                  <h3 class="project-title">Home Service Marketplace App</h3>
+                  <p class="project-desc">
+                    Cross-platform mobile app for booking plumbing, electrical, and cleaning services — featuring clean service discovery, structured booking workflows, and task tracking.
+                  </p>
+                  <div class="project-stack">
+                    <span class="stack-item">.NET MAUI</span>
+                    <span class="stack-item">Blazor Hybrid</span>
+                    <span class="stack-item">MudBlazor</span>
+                  </div>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-ghost btn-sm" data-project-open="marketplace">View Details</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card reveal" data-category="web mobile" data-tilt="4">
+              <div class="project-media">
+                <picture>
+                  <source srcset="assets/project-tasks.webp" type="image/webp" />
+                  <img src="assets/project-tasks.jpg" alt="Project and Task Management System dashboard visualization" width="1200" height="675" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="project-meta">
+                    <span>Operations Tool</span>
+                    <span>Web &amp; Mobile</span>
+                  </div>
+                  <h3 class="project-title">Project &amp; Task Management System</h3>
+                  <p class="project-desc">
+                    Project creation, task assignment, progress tracking, and responsive dashboards engineered for crisp usability across desktop and mobile teams.
+                  </p>
+                  <div class="project-stack">
+                    <span class="stack-item">Blazor Hybrid</span>
+                    <span class="stack-item">MudBlazor</span>
+                    <span class="stack-item">ASP.NET Core</span>
+                  </div>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-ghost btn-sm" data-project-open="taskflow">View Details</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5 -->
+            <article class="project-card reveal" data-category="desktop" data-tilt="4">
+              <div class="project-media">
+                <picture>
+                  <source srcset="assets/project-sftp.webp" type="image/webp" />
+                  <img src="assets/project-sftp.jpg" alt="Cross-platform Windows and macOS SFTP desktop architecture visualization" width="1200" height="675" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="project-meta">
+                    <span>Desktop MVP</span>
+                    <span class="live-tag">Upwork Client</span>
+                  </div>
+                  <h3 class="project-title">Cross-Platform MVP for Windows &amp; macOS</h3>
+                  <p class="project-desc">
+                    Delivered an end-to-end native desktop MVP with secure SFTP file upload and download, strict data validation, and resilient error handling — built independently from discovery to handoff.
+                  </p>
+                  <div class="project-stack">
+                    <span class="stack-item">.NET MAUI</span>
+                    <span class="stack-item">C#</span>
+                    <span class="stack-item">SFTP</span>
+                    <span class="stack-item">Windows / macOS</span>
+                  </div>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-ghost btn-sm" data-project-open="sftp">View Details</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TECHNICAL SKILLS -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">03 · Technical Stack</p>
+            <h2 class="section-title">Practical engineering depth across web, mobile, and AI.</h2>
+            <p class="section-subtitle">
+              Focused on reliable architecture, clean API contracts, hardware/third-party integrations, and shipping maintainable software fast.
+            </p>
+          </div>
+
+          <div class="skills-grid reveal">
+            <div class="skill-group">
+              <div class="skill-group-header">
+                <h3>Backend &amp; Architecture</h3>
+                <span class="skill-group-num">01</span>
+              </div>
+              <ul class="skill-list">
+                <li>C#</li>
+                <li>ASP.NET Core</li>
+                <li>ASP.NET MVC</li>
+                <li>RESTful Web APIs</li>
+                <li>SignalR</li>
+                <li>Entity Framework</li>
+                <li>SQL Server</li>
+                <li>Elsa Workflow</li>
+                <li>Clean Architecture</li>
+                <li>Onion Architecture</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <div class="skill-group-header">
+                <h3>AI &amp; LLM Engineering</h3>
+                <span class="skill-group-num">02</span>
+              </div>
+              <ul class="skill-list">
+                <li>LLM &amp; AI API Integration</li>
+                <li>AI Chat Assistants</li>
+                <li>AI-Powered Web Features</li>
+                <li>AI-Powered Mobile Features</li>
+                <li>Prompt Engineering</li>
+                <li>AI-Assisted Development</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <div class="skill-group-header">
+                <h3>Frontend Web</h3>
+                <span class="skill-group-num">03</span>
+              </div>
+              <ul class="skill-list">
+                <li>Blazor</li>
+                <li>MudBlazor</li>
+                <li>Angular</li>
+                <li>AngularJS</li>
+                <li>React</li>
+                <li>JavaScript</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Bootstrap</li>
+                <li>jQuery</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <div class="skill-group-header">
+                <h3>Mobile &amp; Publishing</h3>
+                <span class="skill-group-num">04</span>
+              </div>
+              <ul class="skill-list">
+                <li>.NET MAUI</li>
+                <li>MAUI Blazor Hybrid</li>
+                <li>Firebase Cloud Messaging (FCM)</li>
+                <li>Google Play Publishing</li>
+                <li>Store Listing Optimization</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <div class="skill-group-header">
+                <h3>Integrations &amp; Workflows</h3>
+                <span class="skill-group-num">05</span>
+              </div>
+              <ul class="skill-list">
+                <li>Real-Time Chat</li>
+                <li>Payment Gateways</li>
+                <li>ZKTeco Biometric Devices</li>
+                <li>M-Files DMS</li>
+                <li>SFTP File Transfer</li>
+                <li>Auth &amp; Authorization</li>
+                <li>E-Signature</li>
+                <li>Workflow Automation</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <div class="skill-group-header">
+                <h3>Other Stacks &amp; DevOps</h3>
+                <span class="skill-group-num">06</span>
+              </div>
+              <ul class="skill-list">
+                <li>Node.js</li>
+                <li>Python</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>GitHub Actions</li>
+                <li>Azure DevOps</li>
+                <li>CI/CD Pipelines</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE & EDUCATION -->
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">04 · Career &amp; Credentials</p>
+            <h2 class="section-title">5+ years building enterprise &amp; client software.</h2>
+            <p class="section-subtitle">
+              Track record spanning travel tech, HRMS &amp; biometric platforms, enterprise logistics (DP World Jeddah), and international freelance delivery.
+            </p>
+          </div>
+
+          <div class="timeline reveal">
+            <article class="role-card is-current">
+              <div class="role-top">
+                <div>
+                  <h3 class="role-title">Full Stack .NET &amp; AI Engineer</h3>
+                  <p class="role-company">Noor Ul Harmain Travel &amp; Tours · Karachi, Pakistan</p>
+                </div>
+                <span class="role-period">09/2026 – Present</span>
+              </div>
+              <ul class="role-points">
+                <li>Designed and built a two-sided system: customer mobile app (live on Google Play, 380+ downloads) and branch web portal for account creation and trip management.</li>
+                <li>Implemented real-time customer–branch chat with SignalR (text, voice, photo, video, documents) and Firebase Cloud Messaging push notifications end to end.</li>
+                <li>Added in-app package browsing and custom quote requests for Umrah and Hajj, owning requirements, testing, deployment, and Play Store updates.</li>
+              </ul>
+            </article>
+
+            <article class="role-card is-current">
+              <div class="role-top">
+                <div>
+                  <h3 class="role-title">Freelance Full Stack .NET &amp; AI Engineer</h3>
+                  <p class="role-company">Fiverr &amp; Upwork · Remote (US, Europe &amp; Global)</p>
+                </div>
+                <span class="role-period">12/2025 – Present</span>
+              </div>
+              <ul class="role-points">
+                <li>Deliver custom web and cross-platform mobile apps for US and European clients using ASP.NET Core, Blazor, MudBlazor, and .NET MAUI.</li>
+                <li>Manage full project lifecycles: discovery, architecture, development, debugging, deployment, and proactive client communication.</li>
+                <li>Audited client prescribing app workflows (Medihub, Fiverr) and delivered practical architectural improvements, earning repeat engagements.</li>
+              </ul>
+            </article>
+
+            <article class="role-card">
+              <div class="role-top">
+                <div>
+                  <h3 class="role-title">Full Stack .NET Engineer</h3>
+                  <p class="role-company">SMCT (Modern Appstech LLC) · Karachi, Pakistan</p>
+                </div>
+                <span class="role-period">06/2023 – 01/2026</span>
+              </div>
+              <ul class="role-points">
+                <li>Architected enterprise HRMS web and .NET MAUI Blazor Hybrid mobile apps covering employee management, attendance, leaves, and payroll workflows.</li>
+                <li>Integrated ZKTeco biometric hardware directly with APIs and SQL Server to automate attendance tracking and eliminate manual entry.</li>
+                <li>Engineered multi-level approval workflows with dynamic role-based access control, plus digital contract management and e-signature solutions.</li>
+              </ul>
+            </article>
+
+            <article class="role-card">
+              <div class="role-top">
+                <div>
+                  <h3 class="role-title">.NET Developer</h3>
+                  <p class="role-company">Texitech · Karachi, Pakistan</p>
+                </div>
+                <span class="role-period">06/2022 – 06/2023</span>
+              </div>
+              <ul class="role-points">
+                <li>Built workflow-based HR leave/attendance applications with automated biometric device integrations.</li>
+                <li>Developed Procure-to-Pay (P2P) workflows for invoice and delivery challan generation integrated with M-Files document management.</li>
+              </ul>
+            </article>
+
+            <article class="role-card">
+              <div class="role-top">
+                <div>
+                  <h3 class="role-title">.NET Developer</h3>
+                  <p class="role-company">S. Abdulla Homes (HomeSolutions) · Karachi, Pakistan</p>
+                </div>
+                <span class="role-period">03/2022 – 06/2022</span>
+              </div>
+              <ul class="role-points">
+                <li>Developed ERP and workflow modules with ASP.NET MVC and .NET Core.</li>
+                <li>Built customer referral and discount approval systems using Elsa Workflow, Web APIs, SQL Server, and AJAX.</li>
+              </ul>
+            </article>
+
+            <article class="role-card">
+              <div class="role-top">
+                <div>
+                  <h3 class="role-title">Junior .NET Developer</h3>
+                  <p class="role-company">OUT2SOL · Karachi, Pakistan</p>
+                </div>
+                <span class="role-period">05/2021 – 01/2022</span>
+              </div>
+              <ul class="role-points">
+                <li>Contributed to enterprise applications for DP World Jeddah, including training management and workplace safety systems.</li>
+                <li>Built ASP.NET Core MVC apps, REST APIs, SQL Server schemas, and employee data sync services in a three-tier architecture.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="edu-grid reveal">
+            <div class="edu-panel">
+              <h3>Education</h3>
+              <div class="edu-list">
+                <div class="edu-item">
+                  <strong>Bachelor of Information Technology (Ongoing)</strong>
+                  <span>Lincoln University College Malaysia (Online)</span>
+                  <time>03/2025 – Present</time>
+                </div>
+                <div class="edu-item">
+                  <strong>Advanced Diploma in Software Engineering</strong>
+                  <span>Aptech Learning Center</span>
+                  <time>2020 – 2023</time>
+                </div>
+                <div class="edu-item">
+                  <strong>Intermediate in Science</strong>
+                  <span>Government Degree College Murad Memon</span>
+                  <time>2016 – 2018</time>
+                </div>
+              </div>
+            </div>
+
+            <div class="edu-panel">
+              <h3>Certification &amp; Community</h3>
+              <div class="edu-list">
+                <div class="edu-item">
+                  <strong>Google Play Academy: Store Listing Certificate</strong>
+                  <span>Google Play Academy · Official Certification</span>
+                  <time>Verified Store Publishing Skills</time>
+                </div>
+                <div class="edu-item">
+                  <strong>Volunteer Full Stack Instructor</strong>
+                  <span>Apex Education Forum (Karachi NGOs)</span>
+                  <time>Taught free community bootcamps covering frontend, backend, APIs, databases &amp; real-world projects.</time>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLIENT FEEDBACK -->
+      <section class="section" id="testimonials">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">05 · Client Feedback</p>
+            <h2 class="section-title">Trusted by repeat clients across continents.</h2>
+          </div>
+
+          <div class="testimonials-grid reveal">
+            <figure class="quote-card">
+              <blockquote>&ldquo;The final result exceeded my expectations.&rdquo;</blockquote>
+              <figcaption>
+                <strong>Repeat Client · USA</strong>
+                <span>BookingMonster Platform</span>
+              </figcaption>
+            </figure>
+
+            <figure class="quote-card">
+              <blockquote>&ldquo;Thorough, professional, and clearly knowledgeable.&rdquo;</blockquote>
+              <figcaption>
+                <strong>Client · Bahamas</strong>
+                <span>Medihub App Workflow Review</span>
+              </figcaption>
+            </figure>
+
+            <figure class="quote-card">
+              <blockquote>&ldquo;Excellent work!&rdquo;</blockquote>
+              <figcaption>
+                <strong>Client · Italy</strong>
+                <span>.NET MAUI Cross-Platform Refinement</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ (SEO RICH SNIPPETS + HELPFUL FOR CLIENTS) -->
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">06 · Common Questions</p>
+            <h2 class="section-title">Quick answers before we build together.</h2>
+          </div>
+
+          <div class="faq-list reveal">
+            <details class="faq-item" open>
+              <summary>What technologies does Aaqib Khalique specialize in?</summary>
+              <p class="faq-answer">
+                I focus primarily on C#, ASP.NET Core, RESTful Web APIs, Blazor, MudBlazor, Angular, React, .NET MAUI Blazor Hybrid, SQL Server, SignalR real-time messaging, Firebase Cloud Messaging (FCM), and practical LLM/AI API integration — plus Node.js and Python where they fit the problem best.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Are you available for freelance or remote full-stack projects?</summary>
+              <p class="faq-answer">
+                Yes. I partner with founders, agencies, and businesses in the US, Europe, Middle East, and Pakistan — directly via WhatsApp as well as through Upwork and Fiverr — for custom web applications, mobile apps, API architecture, and AI feature integration.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can you handle an entire product from database design to Google Play release?</summary>
+              <p class="faq-answer">
+                Absolutely. As a Google Play Academy certified developer who has shipped production apps (including a live two-sided travel app with 380+ downloads), I handle requirements, UI/UX implementation, backend APIs, database schema, real-time chat/push notifications, deployment, and store publishing end to end.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT & WHATSAPP COMPOSER -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">07 · Contact</p>
+            <h2 class="section-title">Let&rsquo;s build something reliable together.</h2>
+            <p class="section-subtitle">
+              Fastest reply is on WhatsApp. Reach out directly for project estimates, architecture reviews, or full-time engineering roles.
+            </p>
+          </div>
+
+          <div class="contact-grid reveal">
+            <div>
+              <div class="contact-channels">
+                <div class="channel-row">
+                  <div>
+                    <span class="channel-label">WhatsApp &amp; Phone</span>
+                    <span class="channel-value">+92 322 8253110</span>
+                  </div>
+                  <a href="https://wa.me/923228253110?text=Assalam%20o%20Alaikum%20Aaqib%2C%20I%20would%20like%20to%20discuss%20a%20project%20with%20you." target="_blank" rel="noopener noreferrer" class="channel-action is-wa">Chat Now</a>
+                </div>
+
+                <div class="channel-row">
+                  <div>
+                    <span class="channel-label">Email</span>
+                    <span class="channel-value">aaqib.khalique@outlook.com</span>
+                  </div>
+                  <button type="button" class="channel-action" data-copy="aaqib.khalique@outlook.com">Copy Email</button>
+                </div>
+
+                <div class="channel-row">
+                  <div>
+                    <span class="channel-label">Location</span>
+                    <span class="channel-value">Karachi, Pakistan (Remote Worldwide)</span>
+                  </div>
+                  <a href="assets/Aaqib_Khalique_CV.pdf" download="Aaqib_Khalique_CV.pdf" class="channel-action">Save CV</a>
+                </div>
+              </div>
+
+              <div class="social-links" aria-label="Professional profiles">
+                <a href="https://linkedin.com/in/aaqib-khalique" target="_blank" rel="noopener noreferrer" class="social-chip">LinkedIn</a>
+                <a href="https://github.com/aaqibkhalique" target="_blank" rel="noopener noreferrer" class="social-chip">GitHub</a>
+                <a href="https://upwork.com/aaqibkhalique" target="_blank" rel="noopener noreferrer" class="social-chip">Upwork</a>
+                <a href="https://fiverr.com/aaqibkhalique" target="_blank" rel="noopener noreferrer" class="social-chip">Fiverr</a>
+                <a href="https://play.google.com/store/apps/details?id=com.companyname.noorulharmain" target="_blank" rel="noopener noreferrer" class="social-chip">Google Play App</a>
+              </div>
+            </div>
+
+            <div class="composer-card">
+              <h3>Send a WhatsApp Inquiry</h3>
+              <p>Compose your project brief below — clicking send opens WhatsApp with your message ready to go.</p>
+
+              <form id="whatsapp-form" class="form-grid" novalidate>
+                <div class="field">
+                  <label for="wa-name">Your Name</label>
+                  <input type="text" id="wa-name" name="name" placeholder="e.g. Tariq Mahmood / Sarah Khan" required />
+                </div>
+
+                <div class="form-row">
+                  <div class="field">
+                    <label for="wa-service">Project Type</label>
+                    <select id="wa-service" name="service">
+                      <option value="Full Stack Web App (ASP.NET Core / Blazor)">Web App (.NET / Blazor)</option>
+                      <option value="Cross-Platform Mobile App (.NET MAUI)">Mobile App (.NET MAUI)</option>
+                      <option value="AI & LLM API Integration">AI &amp; LLM Integration</option>
+                      <option value="API / System Design & Review">API / System Review</option>
+                      <option value="Full-Time Engineering Role">Full-Time Role</option>
+                      <option value="General Consultation">Consultation</option>
+                    </select>
+                  </div>
+
+                  <div class="field">
+                    <label for="wa-timeline">Timeline</label>
+                    <select id="wa-timeline" name="timeline">
+                      <option value="Immediate / ASAP">Immediate / ASAP</option>
+                      <option value="Within 2–4 weeks">Within 2–4 weeks</option>
+                      <option value="1–3 months">1–3 months</option>
+                      <option value="Flexible / Exploring">Flexible</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="wa-message">Brief Details</label>
+                  <textarea id="wa-message" name="message" placeholder="Tell me about the app, problem, or role you have in mind..." required></textarea>
+                </div>
+
+                <div class="composer-footer">
+                  <span class="composer-note">Direct to +92 322 8253110</span>
+                  <button type="submit" class="btn btn-whatsapp" id="wa-submit-btn">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L.06 24l6.3-1.65a11.87 11.87 0 0 0 5.7 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.46-4.44 9.9-9.9 9.9Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+                    Send on WhatsApp
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> <strong>Aaqib Khalique</strong> · Full Stack .NET &amp; AI Engineer · Karachi, Pakistan
         </p>
-    </section>
-    <footer>
-        <p>&copy; 2023 Aaqib Khalique</p>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#top">Top</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="assets/Aaqib_Khalique_CV.pdf" download="Aaqib_Khalique_CV.pdf">Download CV</a>
+          <a href="mailto:aaqib.khalique@outlook.com">Email</a>
+        </nav>
+      </div>
     </footer>
+  </div>
+
+  <!-- Floating WhatsApp Quick Action -->
+  <a href="https://wa.me/923228253110?text=Assalam%20o%20Alaikum%20Aaqib%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat with Aaqib Khalique on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L.06 24l6.3-1.65a11.87 11.87 0 0 0 5.7 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.46-4.44 9.9-9.9 9.9Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+  </a>
+
+  <!-- Project Case-Study Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
+      </div>
+      <div class="modal-content">
+        <p class="modal-meta" id="modal-meta"></p>
+        <h3 id="modal-title"></h3>
+        <p id="modal-summary"></p>
+        <ul class="modal-bullets" id="modal-bullets"></ul>
+        <div class="project-stack" id="modal-stack"></div>
+        <div class="modal-actions">
+          <a id="modal-live-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Live</a>
+          <a id="modal-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">Ask on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/scene3d.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
